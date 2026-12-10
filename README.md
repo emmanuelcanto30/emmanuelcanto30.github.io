@@ -9,7 +9,7 @@ Sitio bilingüe español/inglés para las aplicaciones:
 
 1. Descomprime el ZIP.
 2. Sube todos los archivos directamente a la raíz del repositorio `emmanuelcanto30.github.io`.
-3. Acepta reemplazar los archivos anteriores y elimina del repositorio los archivos antiguos `privacy-quick-polygon-generator.html` y `privacy-quick-mapper-generator.html` si GitHub no los elimina al sincronizar.
+3. Acepta reemplazar los archivos anteriores y elimina del repositorio únicamente el archivo antiguo `privacy-quick-polygon-generator.html`. Conserva `privacy-quick-mapper-generator.html`, ya que QMG mantiene su política independiente.
 4. Haz clic en **Commit changes**.
 5. Espera unos minutos y revisa:
    - https://emmanuelcanto30.github.io/
@@ -19,8 +19,9 @@ Sitio bilingüe español/inglés para las aplicaciones:
 ## URLs de privacidad
 
 - https://emmanuelcanto30.github.io/privacy-quick-gis-surveying-toolkit.html
+- https://emmanuelcanto30.github.io/privacy-quick-mapper-generator.html
 - https://emmanuelcanto30.github.io/privacy-equipment-valuator.html
 
 ## Importante
 
-La política del Toolkit consolida la descripción de las funciones anteriormente separadas de QPG, QMG y QPD. Antes de publicarla, verifica que las declaraciones de Seguridad de los datos de Google Play, los permisos, la configuración de AdMob/consentimiento y el comportamiento de la versión publicada coincidan con lo indicado. Si la app incorpora servicios o recopilación de datos adicionales, esta política debe ajustarse.
+La política del Toolkit consolida la descripción de las funciones anteriormente separadas de QPG, QMG y QPD. La política independiente de Quick Mapper Generator GIS (QMG) se conserva para esa aplicación. Antes de publicarla, verifica que las declaraciones de Seguridad de los datos de Google Play, los permisos, la configuración de AdMob/consentimiento y el comportamiento de la versión publicada coincidan con lo indicado. Si la app incorpora servicios o recopilación de datos adicionales, esta política debe ajustarse.
