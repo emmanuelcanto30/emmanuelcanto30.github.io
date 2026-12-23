@@ -3,7 +3,8 @@
 Sitio bilingüe español/inglés para las aplicaciones: 
 
 - **Quick GIS & Surveying Toolkit** — integra las funciones de Quick Polygon Generator GIS (QPG), Quick Mapper Generator (QMG) y Quick Polygon Divider GIS (QPD) en una sola aplicación.
-- **CartoAgrario MX** — cartografía agraria, consultas y planos.
+- **CartoAgrario MX** — cartografía agraria, consultas y planos (`com.cartoagrariomx.JEUCApps`).
+- **Quick Mapper Generator GIS** — conserva su política original (`com.quickmappergenerator`).
 - **Equipment Valuator**.
 
 ## Publicación
@@ -19,10 +20,10 @@ Sitio bilingüe español/inglés para las aplicaciones:
 
 ## URLs de privacidad
 
-- https://emmanuelcanto30.github.io/privacy-cartoagrario-mx.html
+- CartoAgrario MX (`com.cartoagrariomx.JEUCApps`): https://emmanuelcanto30.github.io/privacy-cartoagrario-mx.html
 
 - https://emmanuelcanto30.github.io/privacy-quick-gis-surveying-toolkit.html
-- https://emmanuelcanto30.github.io/privacy-quick-mapper-generator.html
+- Quick Mapper Generator GIS (`com.quickmappergenerator`): https://emmanuelcanto30.github.io/privacy-quick-mapper-generator.html
 - https://emmanuelcanto30.github.io/privacy-equipment-valuator.html
 
 ## Importante
@@ -35,4 +36,8 @@ Confirma el domicilio del responsable directamente en el aviso conforme al artí
 
 ## Diseño actualizado
 
-Portafolio bilingüe, navegación adaptable, centro de privacidad con políticas vigentes y anteriores, CSS local sin fuentes externas y selección de idioma mediante URL. El aviso de CartoAgrario MX conserva el contenido de la versión anterior, con estilos y controles integrados en su propio HTML.
+Portafolio bilingüe, navegación adaptable, centro de privacidad con políticas vigentes y anteriores, CSS local sin fuentes externas y selección de idioma mediante URL. El aviso de CartoAgrario MX conserva su contenido y diseño, con el identificador independiente `com.cartoagrariomx.JEUCApps`. La política HTML de Quick Mapper Generator se restauró exactamente desde el ZIP original.
+
+## Recursos visuales
+
+La nueva portada y las tarjetas del portafolio usan imágenes ilustrativas generadas para el sitio, guardadas en la carpeta local `assets/` como WebP. No representan fotografías de trabajos realizados ni capturas reales de las aplicaciones. Sube esta carpeta completa junto con los HTML y demás archivos. No se incorporan servicios externos de imágenes.
