@@ -1,40 +1,18 @@
-(function () {
-  const STORAGE_KEY = "emmanuelAppsLanguage";
-
-  function preferredLanguage() {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === "es" || saved === "en") return saved;
-    return navigator.language && navigator.language.toLowerCase().startsWith("es")
-      ? "es"
-      : "en";
+(function(){
+  const buttons=document.querySelectorAll('[data-language-button]');
+  const languageFromURL=new URLSearchParams(location.search).get('lang');
+  function setLanguage(lang,update){
+    const en=lang==='en';document.body.classList.toggle('lang-en',en);document.body.classList.toggle('lang-es',!en);
+    document.documentElement.lang=en?'en':'es';
+    const title=document.documentElement.dataset[en?'titleEn':'titleEs'];if(title)document.title=title;
+    buttons.forEach(b=>{const active=b.dataset.languageButton===lang;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
+    document.querySelectorAll('a[href]').forEach(a=>{
+      const original=a.getAttribute('href');if(original.startsWith('#')||original.includes(':')||original.startsWith('//'))return;
+      const path=new URL(original,location.href);if(en)path.searchParams.set('lang','en');else path.searchParams.delete('lang');
+      a.setAttribute('href',path.pathname.split('/').pop()+path.search+path.hash);
+    });
+    if(update){const url=new URL(location.href);if(en)url.searchParams.set('lang','en');else url.searchParams.delete('lang');history.replaceState(null,'',url);}
   }
-
-  function setLanguage(language) {
-    document.body.classList.remove("lang-es", "lang-en");
-    document.body.classList.add(language === "en" ? "lang-en" : "lang-es");
-    document.documentElement.lang = language === "en" ? "en" : "es";
-    localStorage.setItem(STORAGE_KEY, language);
-
-    document.querySelectorAll("[data-language-button]").forEach((button) => {
-      const active = button.dataset.languageButton === language;
-      button.classList.toggle("active", active);
-      button.setAttribute("aria-pressed", String(active));
-    });
-
-    document.querySelectorAll("[data-title-es][data-title-en]").forEach((element) => {
-      document.title = language === "en"
-        ? element.dataset.titleEn
-        : element.dataset.titleEs;
-    });
-  }
-
-  document.addEventListener("DOMContentLoaded", function () {
-    setLanguage(preferredLanguage());
-
-    document.querySelectorAll("[data-language-button]").forEach((button) => {
-      button.addEventListener("click", function () {
-        setLanguage(button.dataset.languageButton);
-      });
-    });
-  });
+  buttons.forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.languageButton,true)));
+  setLanguage(languageFromURL==='en'?'en':'es',false);
 })();
